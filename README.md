@@ -4,16 +4,17 @@
 
 **Intercept, capture & analyze Facebook HTTPS traffic on Android — no root required**
 
-[![Download APK](https://img.shields.io/badge/⬇_Download_APK_(v584.0.0.51.56)-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](../../releases/latest) &nbsp; [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MUH4MM4DSH4KIB)
+[![Download APK](https://img.shields.io/badge/⬇_Download_APK_(v590.1.0.55.111)-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](../../releases/latest) &nbsp; [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MUH4MM4DSH4KIB)
 
 ![Android](https://img.shields.io/badge/Android_10--14+-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![ARM64](https://img.shields.io/badge/arm64--v8a-blue?style=flat-square)
-![Version](https://img.shields.io/badge/Facebook-v584.0.0.51.56-1877F2?style=flat-square&logo=facebook&logoColor=white)
+![Version](https://img.shields.io/badge/Facebook-v590.1.0.55.111-1877F2?style=flat-square&logo=facebook&logoColor=white)
 ![Root](https://img.shields.io/badge/Root-Not_Required-brightgreen?style=flat-square)
 
-<img width="578" height="1280" alt="Image" src="https://github.com/user-attachments/assets/a3a14e9b-4721-43a2-a044-f8c728800551" />
+<img width="1194" height="740" alt="image" src="https://github.com/user-attachments/assets/2215aeb5-6ef9-472f-8bce-65b016f628c5" />
 
-*Live capture — Facebook Android HTTPS traffic intercepted in cleartext, v584.0.0.51.56.*
+
+*Live capture — Facebook Android HTTPS traffic intercepted in cleartext, v590.1.0.55.111.*
 
 </div>
 
@@ -28,7 +29,7 @@
 
 | App | Package | Version | ABI | Status |
 |-----|---------|:-------:|:---:|:------:|
-| Facebook for Android | `com.facebook.katana` | **584.0.0.51.56** | `arm64-v8a` | ✅ [**Download**](../../releases/latest) |
+| Facebook for Android | `com.facebook.katana` | **590.1.0.55.111** | `arm64-v8a` | ✅ [**Download**](../../releases/latest) |
 
 The patched APK lives in the [**Releases**](../../releases/latest) section. Need the newest build or another version? [Message me on Telegram](https://t.me/MUH4MM4DSH4KIB).
 
