@@ -11,7 +11,7 @@
 ![Version](https://img.shields.io/badge/Facebook-v590.1.0.55.111-1877F2?style=flat-square&logo=facebook&logoColor=white)
 ![Root](https://img.shields.io/badge/Root-Not_Required-brightgreen?style=flat-square)
 
-<img width="1194" height="740" alt="image" src="https://github.com/user-attachments/assets/2215aeb5-6ef9-472f-8bce-65b016f628c5" />
+<img width="1194" height="740" alt="Facebook Android SSL pinning bypass — HTTPS traffic intercepted in cleartext (v590.1.0.55.111)" src="https://github.com/user-attachments/assets/2215aeb5-6ef9-472f-8bce-65b016f628c5" />
 
 
 *Live capture — Facebook Android HTTPS traffic intercepted in cleartext, v590.1.0.55.111.*
